@@ -1,0 +1,1685 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>寰宇雙星 SKY twin｜高雄小港全新完工電梯店住辦三效豪墅</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Noto+Sans+TC:wght@400;600;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root,
+      body[data-theme="royal-gold"] {
+        --bg-page: #091326;
+        --bg-surface: #11203d;
+        --bg-surface-alt: #16294d;
+        --accent-main: #e2b84b;
+        --accent-light: #fae193;
+        --accent-contrast: #101828;
+        --pill-bg: linear-gradient(135deg, #f5d87e, #d4a632);
+        --pill-text: #101828;
+        --pill-border: rgba(250, 225, 147, 0.85);
+        --text-primary: #f8fafc;
+        --text-secondary: #b8c6de;
+        --border-subtle: rgba(226, 184, 75, 0.3);
+        --hero-overlay: linear-gradient(
+          90deg,
+          rgba(6, 19, 44, 0.78) 0%,
+          rgba(6, 19, 44, 0.42) 55%,
+          rgba(6, 19, 44, 0.08) 100%
+        );
+        --line-green: #06c755;
+        --shadow-card: 0 14px 34px rgba(0, 0, 0, 0.45);
+      }
+
+      body[data-theme="forest-morning"] {
+        --bg-page: #f2f6f3;
+        --bg-surface: #ffffff;
+        --bg-surface-alt: #e7f0ea;
+        --accent-main: #1f6e52;
+        --accent-light: #2d8a68;
+        --accent-contrast: #ffffff;
+        --pill-bg: linear-gradient(135deg, #257d5d, #195942);
+        --pill-text: #ffffff;
+        --pill-border: rgba(255, 255, 255, 0.85);
+        --text-primary: #1a2e26;
+        --text-secondary: #4e665c;
+        --border-subtle: rgba(31, 110, 82, 0.22);
+        --hero-overlay: linear-gradient(
+          90deg,
+          rgba(244, 249, 246, 0.86) 0%,
+          rgba(244, 249, 246, 0.52) 55%,
+          rgba(244, 249, 246, 0.08) 100%
+        );
+        --line-green: #06c755;
+        --shadow-card: 0 12px 28px rgba(26, 46, 38, 0.1);
+      }
+
+      body[data-theme="cyber-sky"] {
+        --bg-page: #07192b;
+        --bg-surface: #0d263f;
+        --bg-surface-alt: #123354;
+        --accent-main: #29d3e8;
+        --accent-light: #7beeff;
+        --accent-contrast: #061826;
+        --pill-bg: linear-gradient(135deg, #49e6fa, #14b8d4);
+        --pill-text: #041624;
+        --pill-border: rgba(123, 238, 255, 0.85);
+        --text-primary: #f0f9ff;
+        --text-secondary: #9ec5de;
+        --border-subtle: rgba(41, 211, 232, 0.32);
+        --hero-overlay: linear-gradient(
+          90deg,
+          rgba(5, 26, 48, 0.82) 0%,
+          rgba(5, 26, 48, 0.45) 55%,
+          rgba(5, 26, 48, 0.08) 100%
+        );
+        --line-green: #06c755;
+        --shadow-card: 0 14px 34px rgba(0, 12, 28, 0.5);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family:
+          "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+        background-color: var(--bg-page);
+        color: var(--text-primary);
+        line-height: 1.7;
+        padding-bottom: 76px;
+        transition:
+          background-color 0.35s ease,
+          color 0.35s ease;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .control-bar {
+        position: sticky;
+        top: 0;
+        z-index: 150;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-subtle);
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+      }
+
+      .control-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 20px;
+        max-width: 1140px;
+        margin: 0 auto;
+      }
+
+      .theme-switcher {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .theme-label {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        margin-right: 4px;
+        font-weight: 600;
+      }
+
+      .theme-btn {
+        padding: 6px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--border-subtle);
+        background: transparent;
+        color: var(--text-primary);
+        font-size: 0.85rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .theme-btn.active {
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+        border-color: transparent;
+      }
+
+      .music-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--accent-main);
+        background: var(--bg-surface-alt);
+        color: var(--accent-light);
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .music-btn.playing {
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+      }
+
+      .poster-hero {
+        position: relative;
+        padding: 36px 0 44px;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+
+      .poster-stage {
+        position: relative;
+        border-radius: 18px;
+        overflow: hidden;
+        border: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-card);
+        min-height: 540px;
+        display: flex;
+        align-items: center;
+        background-color: #1658a8;
+      }
+
+      .poster-bg-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+      .poster-overlay {
+        position: absolute;
+        inset: 0;
+        background: var(--hero-overlay);
+        z-index: 2;
+      }
+
+      .poster-content {
+        position: relative;
+        z-index: 3;
+        width: 100%;
+        padding: 40px 36px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .poster-title-area {
+        max-width: 600px;
+      }
+
+      .builder-tag {
+        display: inline-block;
+        font-family: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+        font-size: 1.05rem;
+        font-weight: 700;
+        letter-spacing: 4px;
+        color: var(--accent-light);
+        margin-bottom: 8px;
+      }
+
+      .poster-title-area h1 {
+        font-family: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+        font-weight: 900;
+        font-size: clamp(2.6rem, 5.4vw, 4.1rem);
+        line-height: 1.15;
+        letter-spacing: 8px;
+        color: var(--accent-main);
+      }
+
+      .poster-en {
+        font-family: "Cinzel", "Noto Serif TC", Georgia, serif;
+        font-size: clamp(1.55rem, 3.2vw, 2.45rem);
+        font-weight: 800;
+        letter-spacing: 3px;
+        color: var(--accent-light);
+        margin-top: 4px;
+      }
+
+      .poster-tagline {
+        font-family: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+        margin-top: 14px;
+        font-size: 1.08rem;
+        line-height: 1.8;
+        letter-spacing: 1px;
+        color: #ffffff;
+        font-weight: 700;
+        max-width: 540px;
+      }
+
+      body[data-theme="forest-morning"] .poster-tagline {
+        color: #132a20;
+      }
+
+      .floating-dock {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        margin-top: 8px;
+      }
+
+      .float-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 20px;
+        border-radius: 12px;
+        background: var(--pill-bg);
+        color: var(--pill-text);
+        border: 1.5px solid var(--pill-border);
+        font-family: "Noto Serif TC", "Noto Sans TC", serif;
+        font-size: 1.02rem;
+        font-weight: 900;
+        letter-spacing: 1.5px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
+      }
+
+      .poster-contact-strip {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px 22px;
+        background: rgba(10, 20, 40, 0.84);
+        backdrop-filter: blur(8px);
+        border: 1px solid var(--border-subtle);
+        padding: 12px 20px;
+        border-radius: 12px;
+        color: #fff;
+        max-width: fit-content;
+      }
+
+      .strip-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: "Noto Serif TC", "Noto Sans TC", serif;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #ffe38e;
+      }
+
+      .strip-btn {
+        padding: 5px 12px;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+        border: none;
+      }
+      .strip-btn-call {
+        background: #f5d87e;
+        color: #111;
+      }
+      .strip-btn-line {
+        background: var(--line-green);
+        color: #fff;
+      }
+
+      section.content-sec {
+        padding: 60px 0;
+        border-bottom: 1px solid var(--border-subtle);
+      }
+      .sec-head {
+        text-align: center;
+        margin-bottom: 36px;
+      }
+      .sec-sub {
+        display: block;
+        font-size: 0.8rem;
+        letter-spacing: 3px;
+        color: var(--accent-main);
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .sec-head h2 {
+        font-family: "Noto Serif TC", "Noto Sans TC", serif;
+        font-size: clamp(1.6rem, 3vw, 2.15rem);
+        font-weight: 900;
+        margin-bottom: 8px;
+      }
+      .sec-head p {
+        color: var(--text-secondary);
+        max-width: 640px;
+        margin: 0 auto;
+      }
+
+      .specs-bar {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+      }
+      .spec-box {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 14px;
+        padding: 18px;
+        text-align: center;
+        box-shadow: var(--shadow-card);
+      }
+      .spec-box span {
+        display: block;
+        font-family: "Noto Serif TC", serif;
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--text-secondary);
+      }
+      .spec-box strong {
+        font-family: "Noto Serif TC", serif;
+        font-size: 1.55rem;
+        font-weight: 900;
+        color: var(--accent-main);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 0.7fr;
+        gap: 24px;
+        align-items: start;
+      }
+      .gallery-stage {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 16px;
+        box-shadow: var(--shadow-card);
+      }
+      .gallery-stage img {
+        width: 100%;
+        height: 390px;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+        background: #0d172a;
+      }
+      .gallery-caption {
+        margin-top: 14px;
+      }
+      .gallery-caption h3 {
+        color: var(--accent-main);
+        font-size: 1.2rem;
+        margin-bottom: 4px;
+      }
+      .gallery-caption p {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+      }
+
+      .gallery-thumbs {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .thumb-btn {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        color: var(--text-primary);
+        text-align: left;
+        cursor: pointer;
+      }
+      .thumb-btn.active {
+        border-color: var(--accent-main);
+        background: var(--bg-surface-alt);
+      }
+      .thumb-num {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+        font-weight: 800;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .tabs-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      .mode-tab {
+        padding: 11px 22px;
+        border-radius: 999px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-surface);
+        color: var(--text-secondary);
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .mode-tab.active {
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+        border-color: transparent;
+      }
+      .mode-card {
+        display: none;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: var(--shadow-card);
+      }
+      .mode-card.active {
+        display: block;
+      }
+      .mode-card h3 {
+        color: var(--accent-main);
+        font-size: 1.35rem;
+        margin-bottom: 10px;
+      }
+      .mode-list {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 14px;
+        margin-top: 18px;
+      }
+      .mode-list li {
+        background: var(--bg-surface-alt);
+        padding: 14px 16px;
+        border-radius: 10px;
+        border-left: 3px solid var(--accent-main);
+      }
+      .mode-list li strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .mode-list li span {
+        font-size: 0.92rem;
+        color: var(--text-secondary);
+      }
+
+      .floor-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+      .floor-img-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 16px;
+        box-shadow: var(--shadow-card);
+      }
+      .floor-img-card img {
+        width: 100%;
+        border-radius: 10px;
+        display: block;
+      }
+      .floor-hint {
+        margin-top: 10px;
+        font-size: 0.85rem;
+        color: var(--accent-light);
+      }
+
+      .floor-btns {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+        flex-wrap: wrap;
+      }
+      .f-btn {
+        flex: 1;
+        min-width: 56px;
+        padding: 12px 8px;
+        border-radius: 10px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        font-weight: 800;
+        cursor: pointer;
+      }
+      .f-btn.active {
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+      }
+      .f-detail {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 26px;
+        box-shadow: var(--shadow-card);
+      }
+      .f-detail h3 {
+        color: var(--accent-main);
+        font-size: 1.4rem;
+        margin: 6px 0 12px;
+      }
+      .f-detail ul {
+        list-style: none;
+        margin-top: 14px;
+      }
+      .f-detail ul li {
+        padding: 7px 0;
+        border-bottom: 1px solid var(--border-subtle);
+        color: var(--text-secondary);
+      }
+      .f-detail ul li::before {
+        content: "✦ ";
+        color: var(--accent-main);
+      }
+
+      .loc-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 18px;
+      }
+      .loc-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 14px;
+        padding: 22px;
+        box-shadow: var(--shadow-card);
+      }
+      .loc-card h3 {
+        color: var(--accent-main);
+        margin: 8px 0 6px;
+        font-size: 1.12rem;
+      }
+      .loc-card p {
+        color: var(--text-secondary);
+        font-size: 0.92rem;
+      }
+
+      .yt-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      .yt-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: var(--shadow-card);
+      }
+      .yt-frame {
+        position: relative;
+        padding-top: 56.25%;
+        background: #000;
+      }
+      .yt-frame iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      .yt-body {
+        padding: 18px 20px;
+      }
+      .yt-body h3 {
+        color: var(--accent-main);
+        font-size: 1.1rem;
+        margin-bottom: 6px;
+      }
+      .yt-body p {
+        color: var(--text-secondary);
+        font-size: 0.92rem;
+        margin-bottom: 10px;
+      }
+      .yt-ext {
+        color: var(--accent-light);
+        font-size: 0.88rem;
+        font-weight: 700;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+      .panel-box {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: 16px;
+        padding: 26px;
+        box-shadow: var(--shadow-card);
+      }
+      .panel-box h3 {
+        color: var(--accent-main);
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+      }
+      .slider-row {
+        margin-bottom: 14px;
+      }
+      .slider-row label {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.92rem;
+        color: var(--text-secondary);
+        margin-bottom: 4px;
+      }
+      .slider-row label strong {
+        color: var(--accent-main);
+      }
+      .slider-row input[type="range"] {
+        width: 100%;
+        accent-color: var(--accent-main);
+      }
+      .mortgage-out {
+        margin-top: 16px;
+        padding: 16px;
+        border-radius: 12px;
+        background: var(--bg-surface-alt);
+        border: 1px solid var(--accent-main);
+        text-align: center;
+      }
+      .mortgage-out strong {
+        display: block;
+        font-size: 1.9rem;
+        color: var(--accent-main);
+      }
+
+      .agent-list {
+        list-style: none;
+        margin: 14px 0 20px;
+      }
+      .agent-list li {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border-subtle);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.95rem;
+      }
+      .mini-copy {
+        padding: 4px 10px;
+        border-radius: 6px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-surface-alt);
+        color: var(--text-primary);
+        font-size: 0.8rem;
+        cursor: pointer;
+      }
+
+      .action-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .cta-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 13px 16px;
+        border-radius: 10px;
+        font-weight: 800;
+        font-size: 0.98rem;
+        text-align: center;
+      }
+      .cta-primary {
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+      }
+      .cta-line {
+        background: var(--line-green);
+        color: #fff;
+      }
+
+      .sticky-footer-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 200;
+        background: var(--bg-surface);
+        border-top: 1px solid var(--border-subtle);
+        padding: 10px 16px;
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+      }
+      .sticky-footer-bar .cta-btn {
+        flex: 1;
+        max-width: 240px;
+        padding: 10px 14px;
+      }
+
+      .toast-msg {
+        position: fixed;
+        top: 72px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--accent-main);
+        color: var(--accent-contrast);
+        font-weight: 800;
+        padding: 9px 20px;
+        border-radius: 999px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s;
+        z-index: 300;
+      }
+      .toast-msg.show {
+        opacity: 1;
+      }
+
+      footer {
+        text-align: center;
+        padding: 28px 20px;
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+      }
+
+      @media (max-width: 860px) {
+        .specs-bar {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gallery-grid,
+        .floor-grid,
+        .yt-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+        .poster-content {
+          padding: 28px 20px;
+        }
+        .gallery-stage img {
+          height: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body data-theme="royal-gold">
+    <div id="toast" class="toast-msg">已複製！</div>
+
+    <div class="control-bar">
+      <div class="control-inner">
+        <div class="theme-switcher">
+          <span class="theme-label">🎨 情境風格：</span>
+          <button
+            class="theme-btn active"
+            onclick="setTheme('royal-gold', this)"
+          >
+            皇家星辰金
+          </button>
+          <button class="theme-btn" onclick="setTheme('forest-morning', this)">
+            晴空綠意晨光
+          </button>
+          <button class="theme-btn" onclick="setTheme('cyber-sky', this)">
+            極光科技藍
+          </button>
+        </div>
+        <button id="music-toggle" class="music-btn" onclick="toggleMusic()">
+          <span id="music-icon">🔇</span>
+          <span id="music-text">背景音樂：關</span>
+        </button>
+      </div>
+    </div>
+
+    <section class="poster-hero">
+      <div class="container">
+        <div class="poster-stage">
+          <img
+            src="陽光下的典雅建築與繽紛花園.png"
+            alt="寰宇雙星 SKY twin 陽光下的典雅建築與繽紛花園主視覺"
+            class="poster-bg-img"
+          />
+          <div class="poster-overlay"></div>
+
+          <div class="poster-content">
+            <div class="poster-title-area">
+              <span class="builder-tag">聯瑨建設・全新完工</span>
+              <h1>寰宇雙星</h1>
+              <div class="poster-en">SKY twin</div>
+              <p class="poster-tagline">
+                正對小港森林公園・臨 20 米營口路・地坪 28.13 坪・建坪 101.58
+                坪・面寬 5.8 米電梯店住辦三效旗艦
+              </p>
+            </div>
+
+            <nav class="floating-dock" aria-label="建案功能快速導覽">
+              <a href="#materials" class="float-pill"
+                ><span>🏛️</span><span>頂級建材</span></a
+              >
+              <a href="#triple-use" class="float-pill"
+                ><span>🏢</span><span>店住辦三效</span></a
+              >
+              <a href="#floors" class="float-pill"
+                ><span>📐</span><span>全棟格局</span></a
+              >
+              <a href="#location" class="float-pill"
+                ><span>🌳</span><span>優越地段</span></a
+              >
+              <a href="#videos" class="float-pill"
+                ><span>🎬</span><span>影音介紹</span></a
+              >
+            </nav>
+
+            <div class="poster-contact-strip">
+              <span class="strip-item">歡迎賞屋 0976-566-060</span>
+              <span class="strip-item">LINE ID：0976566060</span>
+              <a href="tel:0976566060" class="strip-btn strip-btn-call"
+                >📞 立即撥號</a
+              >
+              <button
+                class="strip-btn strip-btn-line"
+                onclick="copyText('0976566060')"
+              >
+                💬 複製 LINE
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="specs-bar">
+          <div class="spec-box">
+            <span>氣派建坪</span><strong>101.58 坪</strong>
+          </div>
+          <div class="spec-box">
+            <span>完整地坪</span><strong>28.13 坪</strong>
+          </div>
+          <div class="spec-box">
+            <span>黃金大面寬</span><strong>5.8 米</strong>
+          </div>
+          <div class="spec-box">
+            <span>建築規劃</span><strong>5F 全棟電梯</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">PREMIUM MATERIALS & REAL PHOTOS</span>
+          <h2>頂級建材 × 現場實景空間賞析</h2>
+          <p>
+            閥式基礎穩固結構、巴洛克新古典立面，點擊右側項目切換查看現場實拍空間細節
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-stage">
+            <img
+              id="real-photo-img"
+              src="明亮現代空屋與城市窗景.png"
+              alt="寰宇雙星實景空間"
+            />
+            <div class="gallery-caption">
+              <h3 id="real-photo-title">寬幅採光大空間・明亮城市窗景</h3>
+              <p id="real-photo-desc">
+                大面橫向採光窗引進充足自然光，方正開闊地坪搭配清晰窗外視野，空間規劃自由度極高。
+              </p>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs">
+            <button class="thumb-btn active" onclick="selectPhoto(0, this)">
+              <span class="thumb-num">1</span>
+              <div>
+                <strong>明亮現代空屋與城市窗景</strong>
+                <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                  橫幅窗景・方正大器
+                </div>
+              </div>
+            </button>
+            <button class="thumb-btn" onclick="selectPhoto(1, this)">
+              <span class="thumb-num">2</span>
+              <div>
+                <strong>現代中性色雙洗手台浴室</strong>
+                <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                  雙面盆檯面・大面明鏡
+                </div>
+              </div>
+            </button>
+            <button class="thumb-btn" onclick="selectPhoto(2, this)">
+              <span class="thumb-num">3</span>
+              <div>
+                <strong>明亮對稱的空屋城市窗景</strong>
+                <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                  對稱尺度・採光通透
+                </div>
+              </div>
+            </button>
+            <button class="thumb-btn" onclick="selectPhoto(3, this)">
+              <span class="thumb-num">4</span>
+              <div>
+                <strong>明亮城市景觀瓷磚露台</strong>
+                <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                  開闊天際線・專屬大露台
+                </div>
+              </div>
+            </button>
+            <button class="thumb-btn" onclick="selectPhoto(4, this)">
+              <span class="thumb-num">5</span>
+              <div>
+                <strong>明亮極簡白色廚房</strong>
+                <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                  雙口爐具・烤漆玻璃牆面
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="triple-use" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">TRIPLE FUNCTION</span>
+          <h2>店・住・辦 三效旗艦規劃</h2>
+          <p>
+            點擊下方不同需求模式，探索寰宇雙星如何為您的事業與家庭創造最大價值
+          </p>
+        </div>
+
+        <div class="tabs-row">
+          <button class="mode-tab active" onclick="switchMode('corp', this)">
+            🏢 企業總部／診所事務所
+          </button>
+          <button class="mode-tab" onclick="switchMode('home', this)">
+            🏡 三代同堂電梯豪墅
+          </button>
+          <button class="mode-tab" onclick="switchMode('biz', this)">
+            💎 置產收租／店住合一
+          </button>
+        </div>
+
+        <div id="mode-corp" class="mode-card active">
+          <h3>企業門面氣度，事業起飛的第一站</h3>
+          <p>
+            臨 20 米營口路大馬路，5.8
+            米大面寬搭配新古典石材外觀，自帶企業總部級高信任感。
+          </p>
+          <ul class="mode-list">
+            <li>
+              <strong>1F 氣派接待展示廳</strong
+              ><span
+                >挑高開放空間搭配後方景觀庭院，適合診所、事務所或企業迎賓大廳。</span
+              >
+            </li>
+            <li>
+              <strong>全棟室內電梯無障礙</strong
+              ><span
+                >貴賓上下樓層輕鬆優雅，2F 可規劃大型會議室與招待餐廳。</span
+              >
+            </li>
+            <li>
+              <strong>緊鄰小港國際航空城</strong
+              ><span
+                >快速銜接國道與捷運紅線，商務往來與迎賓接機極具地利優勢。</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div id="mode-home" class="mode-card">
+          <h3>層層獨立套房，長輩與子女都享受私密尊榮</h3>
+          <p>
+            超過百坪的寬闊尺度，結合全棟電梯與乾濕分離衛浴，讓三代同堂既有凝聚力又保有隱私。
+          </p>
+          <ul class="mode-list">
+            <li>
+              <strong>3F・4F 雙整層豪華大主臥</strong
+              ><span>整層大尺度套房規劃，附帶獨立景觀陽台與完整衛浴。</span>
+            </li>
+            <li>
+              <strong>5F 景觀露台套房</strong
+              ><span
+                >專屬空中露台遠眺綠意，可規劃書房、影音室或大孩子獨立空間。</span
+              >
+            </li>
+            <li>
+              <strong>開窗即見萬坪森林公園</strong
+              ><span>正對小港森林公園與運動中心，下樓即可散步運動。</span>
+            </li>
+          </ul>
+        </div>
+
+        <div id="mode-biz" class="mode-card">
+          <h3>樓下創富、樓上享福，進可攻退可守的傳世資產</h3>
+          <p>
+            稀有百坪電梯透天產品，兼顧自用彈性與長期保值性，隨小港航空城發展持續看漲。
+          </p>
+          <ul class="mode-list">
+            <li>
+              <strong>垂直分層・動線互不干擾</strong
+              ><span
+                >1～2F 營業或出租收益，3～5F
+                自住私領域，生活與事業完美平衡。</span
+              >
+            </li>
+            <li>
+              <strong>閥式基礎穩固結構</strong
+              ><span
+                >高規格閥式基礎與嚴選巴洛克建材，耐久度高、維護成本低。</span
+              >
+            </li>
+            <li>
+              <strong>漢民路與高餐大雙商圈</strong
+              ><span>周邊消費人口穩定、對面即有超市，店面效益支撐強勁。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 3：全棟格局（支援多副檔名自動偵測與明確提示） -->
+    <section id="floors" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">FLOOR PLANS</span>
+          <h2>1F～5F 全棟空間格局導覽</h2>
+          <p>點擊 1F 至 5F 樓層按鈕，查看各樓層機能配置亮點</p>
+        </div>
+
+        <div class="floor-grid">
+          <div class="floor-img-card">
+            <img
+              id="floor-plan-img"
+              src="五層樓現代平面圖.png"
+              alt="寰宇雙星 1F 至 5F 格局圖"
+            />
+            <div id="floor-status-msg" class="floor-hint"></div>
+          </div>
+
+          <div>
+            <div class="floor-btns">
+              <button class="f-btn active" onclick="showFloor(1, this)">
+                1F
+              </button>
+              <button class="f-btn" onclick="showFloor(2, this)">2F</button>
+              <button class="f-btn" onclick="showFloor(3, this)">3F</button>
+              <button class="f-btn" onclick="showFloor(4, this)">4F</button>
+              <button class="f-btn" onclick="showFloor(5, this)">5F</button>
+            </div>
+            <div id="floor-info-box" class="f-detail">
+              <span
+                style="
+                  color: var(--accent-main);
+                  font-weight: 700;
+                  font-size: 0.88rem;
+                "
+                >FIRST FLOOR・迎賓與事業門面</span
+              >
+              <h3>1F 開放多功能空間 ＋ 後景觀庭院</h3>
+              <p>
+                5.8
+                米大面寬臨路門面，空間方正無多餘隔間，店面、辦公室、招待會所或寬敞車庫皆宜。
+              </p>
+              <ul>
+                <li>臨 20 米營口路大馬路，門面醒目好停車</li>
+                <li>後方規劃綠意庭院與獨立洗手間</li>
+                <li>配置專屬室內電梯與安全樓梯直達各層</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">PRIME LOCATION</span>
+          <h2>優越地段・交通綠意學區商圈一次擁有</h2>
+          <p>坐落高雄市小港區營口路 37 號、39 號，掌握南高雄核心生活機能</p>
+        </div>
+
+        <div class="loc-grid">
+          <div class="loc-card">
+            <div style="font-size: 1.8rem">✈️</div>
+            <h3>小港國際航空城</h3>
+            <p>
+              緊鄰高雄國際機場門戶、國道高速公路與捷運紅線，南來北往與國際商務快速串聯。
+            </p>
+          </div>
+          <div class="loc-card">
+            <div style="font-size: 1.8rem">🌳</div>
+            <h3>正對小港森林公園</h3>
+            <p>
+              面對萬坪森林公園與小港運動中心，開窗即是遼闊綠海，享受高綠覆健康生活。
+            </p>
+          </div>
+          <div class="loc-card">
+            <div style="font-size: 1.8rem">🎓</div>
+            <h3>高雄餐旅大學文教區</h3>
+            <p>
+              鄰近國立高雄餐旅大學優質學府，人文氣息濃厚，周邊生活配套成熟。
+            </p>
+          </div>
+          <div class="loc-card">
+            <div style="font-size: 1.8rem">🛒</div>
+            <h3>漢民商圈＆對面即超市</h3>
+            <p>
+              近繁華漢民路商圈，開窗對面就是連鎖超市，日常採買與美食餐飲下樓即享。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">VIDEO SHOWCASE</span>
+          <h2>影音介紹・實境導覽</h2>
+          <p>
+            點擊播放兩段專屬建築導覽影片，搶先感受寰宇雙星的百坪尺度與工藝細節
+          </p>
+        </div>
+
+        <div class="yt-grid">
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/F4OunE9kZP4"
+                title="寰宇雙星｜巴洛克建材｜閥式基礎｜豪華電梯店住辦三效建築"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                "
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-body">
+              <h3>① 巴洛克建材 × 閥式基礎全棟工藝導覽</h3>
+              <p>
+                深入介紹一樓多功能空間、二樓大氣客餐廳、三四樓整層大主臥與面對萬坪森林公園的優越視野。
+              </p>
+              <a
+                href="https://www.youtube.com/watch?v=F4OunE9kZP4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="yt-ext"
+                >↗ 前往 YouTube 觀看完整影片</a
+              >
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/60NqzBzvZHk"
+                title="寰宇雙星 SKY twin｜店住辦多功能電梯美宅落成展示"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                "
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-body">
+              <h3>② SKY twin 百坪電梯美宅全新落成</h3>
+              <p>
+                呈現 5.8 米大面寬新古典外觀氣勢，以及地坪 28.13 坪、建坪 101.58
+                坪的寬闊店住辦格局。
+              </p>
+              <a
+                href="https://www.youtube.com/watch?v=60NqzBzvZHk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="yt-ext"
+                >↗ 前往 YouTube 觀看完整影片</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="content-sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-sub">CONTACT & MORTGAGE</span>
+          <h2>購屋財務試算・預約專屬賞屋</h2>
+          <p>
+            歡迎親臨高雄市小港區營口路 37 號、39
+            號現場賞屋，由「資管系房仲」為您專人服務
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel-box">
+            <h3>🧮 簡易房貸月付金試算</h3>
+            <div class="slider-row">
+              <label>預計房屋總價 <strong id="p-val">3,680 萬</strong></label
+              ><input
+                type="range"
+                id="in-price"
+                min="2000"
+                max="6000"
+                step="10"
+                value="3680"
+                oninput="updateLoan()"
+              />
+            </div>
+            <div class="slider-row">
+              <label>貸款成數 <strong id="r-val">8 成</strong></label
+              ><input
+                type="range"
+                id="in-ratio"
+                min="5"
+                max="8.5"
+                step="0.5"
+                value="8"
+                oninput="updateLoan()"
+              />
+            </div>
+            <div class="slider-row">
+              <label>貸款年限 <strong id="y-val">30 年</strong></label
+              ><input
+                type="range"
+                id="in-years"
+                min="20"
+                max="40"
+                step="5"
+                value="30"
+                oninput="updateLoan()"
+              />
+            </div>
+            <div class="slider-row">
+              <label>預估年利率 <strong id="i-val">2.20 %</strong></label
+              ><input
+                type="range"
+                id="in-rate"
+                min="1.8"
+                max="3.5"
+                step="0.05"
+                value="2.20"
+                oninput="updateLoan()"
+              />
+            </div>
+            <div class="mortgage-out">
+              <span style="font-size: 0.88rem; color: var(--text-secondary)"
+                >本息平均攤還・預估每月應付</span
+              >
+              <strong id="out-monthly">NT$ 111,813</strong>
+              <small id="out-detail" style="color: var(--text-secondary)"
+                >自備款約 736 萬｜貸款總額約 2,944 萬</small
+              >
+            </div>
+          </div>
+
+          <div class="panel-box">
+            <h3>🔍 資管系房仲｜聯瑨建設專任賞屋</h3>
+            <p style="color: var(--text-secondary); font-size: 0.94rem">
+              想索取完整坪數明細表、預約白天或夜間賞屋時段，歡迎隨時來電或加入
+              LINE 好友聯繫！
+            </p>
+            <ul class="agent-list">
+              <li>
+                <span>📍 基地：高雄市小港區營口路 37、39 號</span
+                ><button
+                  class="mini-copy"
+                  onclick="copyText('高雄市小港區營口路37號')"
+                >
+                  複製
+                </button>
+              </li>
+              <li>
+                <span>📞 賞屋專線：<strong>0976-566-060</strong></span
+                ><button class="mini-copy" onclick="copyText('0976566060')">
+                  複製
+                </button>
+              </li>
+              <li>
+                <span>💬 LINE ID：<strong>0976566060</strong></span
+                ><button class="mini-copy" onclick="copyText('0976566060')">
+                  複製
+                </button>
+              </li>
+            </ul>
+            <div class="action-pair">
+              <a href="tel:0976566060" class="cta-btn cta-primary"
+                >📞 立即撥打專線</a
+              >
+              <a
+                href="https://line.me/ti/p/~0976566060"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-btn cta-line"
+                >💬 加 LINE 預約賞屋</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>
+          寰宇雙星 SKY twin｜聯瑨建設｜賞屋專線：0976-566-060｜LINE
+          ID：0976566060
+        </p>
+        <p style="margin-top: 4px; opacity: 0.75">
+          網頁設計：資管系房仲｜本網頁示意圖與裝潢擺設僅供參考，實際規格以正式買賣契約書及地政登記為準。
+        </p>
+      </div>
+    </footer>
+
+    <div class="sticky-footer-bar">
+      <a href="tel:0976566060" class="cta-btn cta-primary"
+        >📞 撥打 0976-566-060</a
+      >
+      <a
+        href="https://line.me/ti/p/~0976566060"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn cta-line"
+        >💬 LINE：0976566060</a
+      >
+    </div>
+
+    <script>
+      // 格局圖自動嘗試常見檔名變體，找不到時顯示明確提示
+      (function initFloorPlanLoader() {
+        const candidates = [
+          "五層樓現代平面圖.jpg",
+          "五層樓現代平面圖.JPG",
+          "五層樓現代平面圖.png",
+          "五層樓現代平面圖.PNG",
+          "五層樓現代平面圖.webp",
+        ];
+        let idx = 0;
+        const img = document.getElementById("floor-plan-img");
+        const msg = document.getElementById("floor-status-msg");
+
+        function tryNext() {
+          if (idx < candidates.length) {
+            const currentName = candidates[idx++];
+            img.src = encodeURI(currentName);
+          } else {
+            msg.textContent =
+              "⚠️ 找不到「五層樓現代平面圖.jpg」：請確認圖片與 HTML 在同一個資料夾，且檔名結尾沒有多餘的 .jpg 或不同副檔名。";
+            img.src =
+              "data:image/svg+xml;utf8," +
+              encodeURIComponent(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">' +
+                  '<rect width="800" height="480" fill="#f5f2eb" rx="12"/>' +
+                  '<text x="400" y="190" fill="#131c2e" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle">尚未讀取到：五層樓現代平面圖.jpg</text>' +
+                  '<text x="400" y="235" fill="#475569" font-family="sans-serif" font-size="18" text-anchor="middle">請檢查檔案是否放在同資料夾、副檔名是否為 .jpg</text>' +
+                  "</svg>",
+              );
+          }
+        }
+
+        img.addEventListener("error", tryNext);
+        img.addEventListener("load", () => {
+          if (!img.src.startsWith("data:image/svg+xml")) {
+            msg.textContent = "";
+          }
+        });
+      })();
+
+      function setTheme(themeName, btnEl) {
+        document.body.setAttribute("data-theme", themeName);
+        document
+          .querySelectorAll(".theme-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btnEl.classList.add("active");
+      }
+
+      let audioCtx = null,
+        musicTimer = null,
+        isPlaying = false,
+        chordStep = 0;
+      const chordProgression = [
+        [261.63, 329.63, 392.0, 493.88],
+        [220.0, 261.63, 329.63, 392.0],
+        [174.61, 220.0, 261.63, 329.63],
+        [196.0, 246.94, 293.66, 329.63],
+      ];
+
+      function playSoftChord() {
+        if (!audioCtx || !isPlaying) return;
+        const notes = chordProgression[chordStep % chordProgression.length];
+        chordStep++;
+        notes.forEach((freq, idx) => {
+          const startTime = audioCtx.currentTime + idx * 0.28;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, startTime);
+          gain.gain.setValueAtTime(0.0001, startTime);
+          gain.gain.exponentialRampToValueAtTime(0.035, startTime + 0.15);
+          gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 2.6);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(startTime);
+          osc.stop(startTime + 2.7);
+        });
+      }
+
+      function toggleMusic() {
+        const btn = document.getElementById("music-toggle");
+        const icon = document.getElementById("music-icon");
+        const text = document.getElementById("music-text");
+        if (!isPlaying) {
+          if (!audioCtx) {
+            const AudioContextClass =
+              window.AudioContext || window.webkitAudioContext;
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          isPlaying = true;
+          btn.classList.add("playing");
+          icon.textContent = "🎵";
+          text.textContent = "背景音樂：開";
+          playSoftChord();
+          musicTimer = setInterval(playSoftChord, 2800);
+        } else {
+          isPlaying = false;
+          clearInterval(musicTimer);
+          btn.classList.remove("playing");
+          icon.textContent = "🔇";
+          text.textContent = "背景音樂：關";
+        }
+      }
+
+      const realPhotos = [
+        {
+          file: "明亮現代空屋與城市窗景.png",
+          title: "寬幅採光大空間・明亮城市窗景",
+          desc: "大面橫向採光窗引進充足自然光，方正開闊地坪搭配清晰窗外視野，空間規劃自由度極高。",
+        },
+        {
+          file: "現代中性色雙洗手台浴室.png",
+          title: "現代中性色雙洗手台精品衛浴",
+          desc: "配置雙洗臉盆、深色石材檯面與大面明鏡，中性色磁磚與木紋櫃體呈現沉穩質感。",
+        },
+        {
+          file: "明亮對稱的空屋城市窗景.png",
+          title: "明亮對稱大尺度空間 × 城市窗景",
+          desc: "對稱柱位與方正格局讓視覺更延伸，自然採光明亮通透，適合規劃整層主臥或接待空間。",
+        },
+        {
+          file: "明亮城市景觀瓷磚露台.png",
+          title: "明亮城市景觀瓷磚露台・專屬空中花園",
+          desc: "寬敞平整瓷磚露台搭配建築框景設計，藍天與城市綠意盡收眼底，適合休憩與賞景。",
+        },
+        {
+          file: "明亮極簡白色廚房人體藝術 alcove.png",
+          title: "明亮極簡白色廚房組",
+          desc: "配置雙口爐具、水槽、抽油煙機與清透烤漆玻璃牆面，上下收納櫃體齊全好清理。",
+        },
+      ];
+
+      function selectPhoto(index, btnEl) {
+        document
+          .querySelectorAll(".thumb-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btnEl.classList.add("active");
+        const item = realPhotos[index];
+        document.getElementById("real-photo-img").src = encodeURI(item.file);
+        document.getElementById("real-photo-title").textContent = item.title;
+        document.getElementById("real-photo-desc").textContent = item.desc;
+      }
+
+      function switchMode(key, btnEl) {
+        document
+          .querySelectorAll(".mode-tab")
+          .forEach((b) => b.classList.remove("active"));
+        document
+          .querySelectorAll(".mode-card")
+          .forEach((c) => c.classList.remove("active"));
+        btnEl.classList.add("active");
+        document.getElementById("mode-" + key).classList.add("active");
+      }
+
+      const floorsInfo = {
+        1: {
+          tag: "FIRST FLOOR・迎賓與事業門面",
+          title: "1F 開放多功能空間 ＋ 後景觀庭院",
+          desc: "5.8 米大面寬臨路門面，空間方正無多餘隔間，店面、辦公室、招待會所或寬敞車庫皆宜。",
+          list: [
+            "臨 20 米營口路大馬路，門面醒目好停車",
+            "後方規劃綠意庭院與獨立洗手間",
+            "配置專屬室內電梯與安全樓梯直達各層",
+          ],
+        },
+        2: {
+          tag: "SECOND FLOOR・家族凝聚與宴客核心",
+          title: "2F 大氣客餐廳 ＋ 現代寬敞廚房",
+          desc: "整層規劃為起居與宴客重心，大尺度客餐廳相連並配置完整現代廚具組。",
+          list: [
+            "開放式大客餐廳設計，動線流暢採光極佳",
+            "預留中島與大型餐桌尺度，家族聚會從容大器",
+            "配備陽台與獨立衛浴，不干擾樓上私領域",
+          ],
+        },
+        3: {
+          tag: "THIRD FLOOR・總統級私密領域",
+          title: "3F 整層豪華大主臥套房",
+          desc: "享受一整層只屬於自己的尊榮空間，大面橫向採光窗引進自然光線。",
+          list: [
+            "整層主臥奢華尺度，媲美五星級飯店套房",
+            "乾濕分離精品衛浴＋獨立採光陽台",
+            "電梯直達門口，長輩或主人上下樓輕鬆無負擔",
+          ],
+        },
+        4: {
+          tag: "FOURTH FLOOR・雙主臥尊榮規劃",
+          title: "4F 整層豪華大主臥套房",
+          desc: "同樣擁有整層大主臥規格，適合三代同堂讓父母與子女各自享有完整套房天地。",
+          list: [
+            "雙整層大主臥設計，家庭成員享有最高隱私",
+            "寬敞空間可容納 King Size 大床與獨立衣帽間",
+            "高樓層視野開闊，通風採光俱佳",
+          ],
+        },
+        5: {
+          tag: "FIFTH FLOOR・空中花園與百變空間",
+          title: "5F 景觀露台套房",
+          desc: "頂樓套房結合前向景觀大露台，白天遠眺小港森林公園綠意，夜晚化身星空休憩吧台。",
+          list: [
+            "專屬景觀大露台，適合園藝植栽、烤肉聚會或星空茶席",
+            "室內套房附完整衛浴，可作孝親房、書房或視聽室",
+            "電梯直達 5 樓，日常進出與搬運極度便利",
+          ],
+        },
+      };
+
+      function showFloor(num, btnEl) {
+        document
+          .querySelectorAll(".f-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btnEl.classList.add("active");
+        const d = floorsInfo[num];
+        document.getElementById("floor-info-box").innerHTML = `
+        <span style="color: var(--accent-main); font-weight: 700; font-size: 0.88rem;">${d.tag}</span>
+        <h3>${d.title}</h3>
+        <p>${d.desc}</p>
+        <ul>${d.list.map((x) => `<li>${x}</li>`).join("")}</ul>
+      `;
+      }
+
+      function updateLoan() {
+        const price = parseFloat(document.getElementById("in-price").value);
+        const ratio = parseFloat(document.getElementById("in-ratio").value);
+        const years = parseInt(document.getElementById("in-years").value, 10);
+        const rate = parseFloat(document.getElementById("in-rate").value);
+        document.getElementById("p-val").textContent =
+          price.toLocaleString() + " 萬";
+        document.getElementById("r-val").textContent = ratio + " 成";
+        document.getElementById("y-val").textContent = years + " 年";
+        document.getElementById("i-val").textContent = rate.toFixed(2) + " %";
+        const loanWan = Math.round(price * (ratio / 10));
+        const downWan = Math.round(price - loanWan);
+        const principal = loanWan * 10000;
+        const mRate = rate / 100 / 12;
+        const months = years * 12;
+        const factor = Math.pow(1 + mRate, months);
+        const monthly = Math.round((principal * mRate * factor) / (factor - 1));
+        document.getElementById("out-monthly").textContent =
+          "NT$ " + monthly.toLocaleString();
+        document.getElementById("out-detail").textContent =
+          `自備款約 ${downWan.toLocaleString()} 萬｜貸款總額約 ${loanWan.toLocaleString()} 萬`;
+      }
+
+      function copyText(txt) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(txt)
+            .then(() => showToast(`已複製：${txt}`));
+        } else {
+          const inp = document.createElement("input");
+          inp.value = txt;
+          document.body.appendChild(inp);
+          inp.select();
+          document.execCommand("copy");
+          document.body.removeChild(inp);
+          showToast(`已複製：${txt}`);
+        }
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById("toast");
+        t.textContent = msg;
+        t.classList.add("show");
+        setTimeout(() => t.classList.remove("show"), 2200);
+      }
+
+      updateLoan();
+    </script>
+  </body>
+</html>
